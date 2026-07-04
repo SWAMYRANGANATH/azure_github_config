@@ -3,6 +3,7 @@
 
 
  //test.use({ browserName: 'webkit'});
+ test.describe.configure({mode},"parallel")
  test('@Web Browser Context-Validating Error login', async ({browser})=>
  {
    
@@ -73,27 +74,7 @@
 
 
 
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-    
-
-
-
-
-
+   
    const  text = await newPage.locator(".red").textContent();
     const arrayText = text.split("@")
     const domain =  arrayText[1].split(" ")[0]
